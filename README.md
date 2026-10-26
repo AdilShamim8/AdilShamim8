@@ -12,7 +12,7 @@
 Open to AI/ML roles, consulting, and research work.
 
 <p>
-  <a href="https://www.adilshamim.me/assets/docs/AdilShamim_SeniorAIEngineer.pdf">
+  <a href="https://www.adilshamim.me/assets/docs/AdilShamim_AI_Engineer_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-red?style=for-the-badge&logo=adobe">
   </a>
   <a href="https://www.adilshamim.me/">
