@@ -2,8 +2,8 @@
 
 **AI engineer and founder. I build AI agents that do real work, and I want to understand what it takes to get from those agents to AGI.**
 
-- Founder and CEO of [ReWoo](https://rewoo.tech/): AI agents that run business work for early-stage founders
-- CTO at a UK-based fintech startup
+- Founder of [ReWoo](https://rewoo.tech/): AI agents that run business work for early-stage founders
+- AI Engineer at a UK-based fintech startup (FinAI)[finai8.com]
 - Kaggle Master, top 1% 
 - Built [Toolly](https://adilshamim8.github.io/Toolly/) solo: 500+ AI tools
 
