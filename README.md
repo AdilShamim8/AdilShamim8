@@ -1,18 +1,12 @@
 # Hola, I'm Adil Shamim
 
-**AI engineer and founder. I build AI agents that do real work, and I want to understand what it takes to get from those agents to AGI.**
+I like solving hard problems and building things that are useful.
 
-- Founder of [ReWoo](https://rewoo.tech/): AI agents that run business work for early-stage founders
-- AI Engineer at a UK-based fintech startup [FinAI](finai8.com)
-- Kaggle Master, top 1% 
-- Built [Toolly](https://adilshamim8.github.io/Toolly/) solo: 500+ AI tools
+I'm an AI engineer at [FinAI](https://finai8.com/) and the founder of [ReWoo](https://rewoo.tech/). Right now, I'm building AI agents and exploring how to make them more reliable, safe, and capable.
 
-*Ask me about: production RAG (hybrid search, reranking, evals), multi-agent systems with LangGraph, and Kaggle competition strategy*
+Previously, I built [Toolly](https://github.com/AdilShamim8/Toolly) ([live site](https://adilshamim8.github.io/Toolly/)). I’m also a [Kaggle Notebooks Master](https://www.kaggle.com/adilshamim8).
 
-Open to AI/ML roles, consulting, and research work.
-
-<p>
-  <a href="https://www.adilshamim.me/assets/docs/AdilShamim_AI_Engineer_Resume.pdf">
+<p>  <a href="https://www.adilshamim.me/assets/docs/AdilShamim_AI_Engineer_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-red?style=for-the-badge&logo=adobe">
   </a>
   <a href="https://www.adilshamim.me/">
@@ -20,23 +14,46 @@ Open to AI/ML roles, consulting, and research work.
   </a>
 </p>
 
-## Featured Projects
+## What I'm building
+
+- **[Agentic AI Eval Harness](https://github.com/AdilShamim8/Agentic-AI-Eval-Harness)** — Regression tests for AI agents: 320 golden cases, failure analysis, and CI gates. Benchmarks use a scripted backend.
+- **[Agentic RAG Platform](https://github.com/AdilShamim8/Agentic-RAG-Platform)** — Retrieval, evaluation, security, and observability for AI systems working with changing knowledge.
+- **[Bangla Diarizz / BUET CSE Fest](https://github.com/AdilShamim8/BUET-CSE-Fest-2026)** — Bengali speech recognition and speaker diarization using Whisper and pyannote.
+
+## What I'm exploring
+
+I'm curious about machine reasoning, AI safety, and what it takes to move from today's agents toward more general intelligence.
+
+- [Bengali Hallucination Detection with Retrieval and Programs](https://arxiv.org/abs/2610.22892) — first-author preprint on how retrieval and computation can help evaluate model responses.
+- [Bangla Diarizz](https://www.researchgate.net/publication/401194830_Bangla_Diarizz_Domain-Adapted_Speaker_Diarization_for_Bengali_Long-Form_Audio) — first-author manuscript on speaker diarization; 56% shorter runtime on 14 test files.
+
+<details>
+<summary>More research, open-source work and recognition</summary>
+
+- **ELITE Research Lab (Sep–Dec 2026):** LLM-assisted software testing and learnable audio front ends.
+- **[Kaggle Notebooks Master](https://www.kaggle.com/adilshamim8)** — [competition solutions](https://github.com/AdilShamim8/Kaggle_Competitions).
+- **National Legal-Tech Hackathon 2026** — first runner-up with Team CoU JusticeLab ([event results](https://www.undp.org/bangladesh/press-releases/young-innovators-reimagine-future-digital-legal-aid-bangladesh)).
+- **OpenSky** — contributions to [clipboard error handling](https://github.com/saadkamal/opensky/pull/99) and [timeout regression handling](https://github.com/saadkamal/opensky/pull/117).
+
+</details>
+
+## More of my work
+<details>
+<summary><strong>Browse my engineering projects, experiments, and learning resources</strong></summary>
 
 ### Generative AI & LLM Engineering
-- **[Production-grade-RAG](https://github.com/AdilShamim8/Production-grade-RAG)** — Production RAG API built on FastAPI, LangChain, OpenAI, and Qdrant with retrieval evaluation and query monitoring
-- **[Training Data Bot](https://github.com/AdilShamim8/Training_Data_Bot)** — Automated pipeline converting raw documents into quality-scored LLM fine-tuning datasets for QA, classification, and summarization tasks
-- **[NeuroBridge](https://github.com/AdilShamim8/NeuroBridge)** — Middleware layer connecting LLMs to external systems and APIs for seamless production agentic integration
+- **[Training Data Bot](https://github.com/AdilShamim8/Training_Data_Bot)** — Document-to-dataset pipeline for LLM fine-tuning.
+- **[Production-grade-RAG](https://github.com/AdilShamim8/Production-grade-RAG)** — RAG API implementation using FastAPI, LangChain, OpenAI, and Qdrant with retrieval evaluation and query monitoring
+- **[NeuroBridge](https://github.com/AdilShamim8/NeuroBridge)** — Experiments connecting LLMs with external systems and APIs
 - **[GPT-2-Rebuild-nanoGPT](https://github.com/AdilShamim8/GPT-2-Rebuild-nanoGPT)** — Step-by-step GPT-2 reconstruction from scratch, following Karpathy's methodology for deep architectural understanding
 - **[GenAI-Roadmap-with-Notes-Using-LangChain](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-Using-LangChain)** — Structured GenAI learning path with hands-on LangChain implementations and architectural notes
 - **[Agentic-AI-Roadmap-with-Notes-Using-LangGraph](https://github.com/AdilShamim8/Agentic-AI-Roadmap-with-Notes-Using-LangGraph)** — End-to-end agentic AI curriculum with LangGraph implementations, from single agents to multi-agent orchestration
-- **[claude-research-excellence](https://github.com/AdilShamim8/claude-research-excellence)** — AI-powered research paper creation framework built for top-tier academic rigor
-- **[Agentic-RAG-Platform](https://github.com/AdilShamim8/Agentic-RAG-Platform)** — ⭐ Reproducible, evaluated, secured, and deployable Agentic RAG platform for continuously changing organizational knowledge
-- **[Agentic-AI-Eval-Harness](https://github.com/AdilShamim8/Agentic-AI-Eval-Harness)** ⭐ — Production-grade evaluation harness for agentic AI systems
+- **[claude-research-excellence](https://github.com/AdilShamim8/claude-research-excellence)** — Research workflow and writing-support resources for AI-assisted research
 - **[RAG-Roadmap-with-Notes-and-Projects](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects)** — End-to-end learning path for Retrieval-Augmented Generation, from core concepts to agentic RAG systems and production deployment
 
 ### Machine Learning Systems
-- **[100 AI Machine Learning Deep Learning Projects](https://github.com/AdilShamim8/100-AI-ML-DL-Projects)** — 100 production-oriented AI solutions spanning computer vision, NLP, and deep learning
-- **[Prices_Predictor_System](https://github.com/AdilShamim8/Prices_Predictor_System)** — End-to-end ML pipeline for price prediction with ZenML orchestration and MLflow experiment tracking
+- **[Price Predictor System](https://github.com/AdilShamim8/Prices_Predictor_System)** — Reproducible ML pipeline with ZenML and MLflow.
+- **[100 AI Machine Learning Deep Learning Projects](https://github.com/AdilShamim8/100-AI-ML-DL-Projects)** — A collection of practice projects spanning computer vision, NLP, and deep learning
 - **[ML-Algorithm-Library](https://github.com/AdilShamim8/ML-Algorithm-Library)** — Pure-Python implementations of core ML algorithms — built to understand, not just use
 - **[ML Roadmap and Notes](https://github.com/AdilShamim8/ML-Roadmap-and-Notes)** — Curated ML learning path with structured notes from fundamentals through advanced topics
 - **[Book Recommender System](https://github.com/AdilShamim8/Book-Recommender-System)** — Collaborative and content-based recommendation engine using user reading history
@@ -47,10 +64,9 @@ Open to AI/ML roles, consulting, and research work.
 - **[50-Days-of-Machine-Learning](https://github.com/AdilShamim8/50-Days-of-Machine-Learning)** — An immersive 50-day project guiding learners through essential ML concepts with daily hands-on exercises
 
 ### NLP & Speech AI
-- **[BUET-CSE-Fest-2026](https://github.com/AdilShamim8/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
-- **[Resume Screening](https://github.com/AdilShamim8/Resume-Screening)** — NLP pipeline for automated, bias-aware candidate evaluation
+- **[Resume Screening](https://github.com/AdilShamim8/Resume-Screening)** — NLP experiment for resume analysis and candidate screening
 - **[Sentiment Analysis](https://github.com/AdilShamim8/Sentiment-analysis)** — Text sentiment classification deployed as an interactive Streamlit application
-- **[Email Spam Classifier](https://github.com/AdilShamim8/Email-Spam-Classifier)** — High-accuracy spam detection using ML with NLP preprocessing
+- **[Email Spam Classifier](https://github.com/AdilShamim8/Email-Spam-Classifier)** — Spam detection experiment using ML and NLP preprocessing
 - **[Prompt Engineering](https://github.com/AdilShamim8/Prompt-Engineering)** — Curated resources for systematic prompt design and optimization
 
 ### Computer Vision
@@ -59,7 +75,7 @@ Open to AI/ML roles, consulting, and research work.
 - **[Cat vs Dog Classification](https://github.com/AdilShamim8/Cat_Vs_Dog_Image_Classification_Project)** — CNN binary image classifier trained and benchmarked on the standard dataset
 
 ### Data Analysis & Visualization
-- **[QuantScope](https://github.com/AdilShamim8/QuantScope)** — Quantitative stock analysis platform combining fundamental and technical data for investment research
+- **[QuantScope](https://github.com/AdilShamim8/QuantScope)** — Quantitative stock research with LLM-assisted explanations.
 - **[Vendor-Performance-Analysis](https://github.com/AdilShamim8/Vendor-Performance-Analysis)** — Vendor metric analysis for procurement optimization and supply chain decision-making
 - **[COVID-19 Global Impact Analysis](https://github.com/AdilShamim8/COVID-19_Global_Impact_Analysis)** — Statistical analysis of WHO global COVID-19 data across regions and time periods
 - **[Olympic History Analysis](https://github.com/AdilShamim8/Olympic_History_Analysis)** — Visualization of 120 years of Olympic performance and national achievement trends
@@ -68,16 +84,16 @@ Open to AI/ML roles, consulting, and research work.
 
 ### Tools & Web Applications
 - **[PaperMap](https://github.com/AdilShamim8/PaperMap)** — Visual library transforming landmark AI research papers into structured, interactive educational experiences
-- **[Toolly](https://github.com/AdilShamim8/Toolly)** — AI-powered productivity platform powering toolly.tech
+- **[Toolly](https://github.com/AdilShamim8/Toolly)** — An open-source platform for discovering AI tools
 - **[Toolly_Studio](https://github.com/AdilShamim8/Toolly_Studio)** — Streamlit app for professional product ad generation using Bria AI's image APIs
-- **[Harvard Website](https://github.com/AdilShamim8/Harvard-Website)** — Clean, responsive portfolio site built on Harvard's visual design language
+- **[Harvard Website](https://github.com/AdilShamim8/Harvard-Website)** — Responsive website design practice
 - **[100 Simple Websites](https://github.com/AdilShamim8/100-Simple-Websites)** — Progressive front-end projects covering HTML, CSS, and JavaScript fundamentals
 - **[Personal Website](https://github.com/AdilShamim8/AdilShamim8.github.io)** — Portfolio at adilshamim8.github.io showcasing projects and technical writing
 - **[LearnEnglish](https://github.com/AdilShamim8/LearnEnglish)** — Interactive Bengali-to-English vocabulary platform covering the 3,000 most common English words
 
 ### Learning Resources & Curricula
 - **[AI-Engineering](https://github.com/AdilShamim8/AI-Engineering)** — Research into AI engineering interview assignments, take-home challenges, and hiring practices
-- **[Fintech-AI-Engineer-Mastery](https://github.com/AdilShamim8/Fintech-AI-Engineer-Mastery)** — Expert-level curriculum and engineering lab for AI Engineers specializing in Financial Technology
+- **[Fintech-AI-Engineer-Mastery](https://github.com/AdilShamim8/Fintech-AI-Engineer-Mastery)** — Curriculum and engineering exercises for financial AI systems
 - **[Awesome-AI_ML-Startups](https://github.com/AdilShamim8/Awesome-AI_ML-Startups)** — Community-driven monthly tracker of AI/ML and tech startups, sourced from YC, Crunchbase, Forbes AI 50, and top VC portfolios
 - **[fde-field-guide](https://github.com/AdilShamim8/fde-field-guide)** — A practical field guide to becoming and working as a Forward Deployed Engineer
 - **[DSAwithPython](https://github.com/AdilShamim8/DSAwithPython)** — Python implementations of fundamental data structures and algorithms
@@ -86,16 +102,16 @@ Open to AI/ML roles, consulting, and research work.
 - **[AI-for-Everyone](https://github.com/AdilShamim8/AI-for-Everyone)** — A free 30-day beginner roadmap teaching non-technical people to use AI in daily life, in Bengali and English
 - **[cheat_sheet](https://github.com/AdilShamim8/cheat_sheet)** — Fast-loading developer reference platform distilled to the 20% of knowledge that resolves 80% of real-world usage
 - **[System-Design-For-AI](https://github.com/AdilShamim8/System-Design-For-AI)** — System design for AI, taught like a story, from zero to production
-- **[CloudAcademy](https://github.com/AdilShamim8/CloudAcademy)** — AWS Cloud learning platform, beginner to expert
+- **[CloudAcademy](https://github.com/AdilShamim8/CloudAcademy)** — AWS Cloud learning resources
 
-> **`Kaggle Competition Solutions:`** [AdilShamim8/Kaggle_Competitions](https://github.com/AdilShamim8/Kaggle_Competitions)
+</details>
 
 ---
 
-## Learn by Doing. Become an AI Engineer.
+<details>
+<summary><strong>Learn by Doing — my five-project AI engineering curriculum</strong></summary>
 
-> **5 projects. Real systems. Zero hand-holding.**  
-> A hands-on curriculum for engineers who want to go from understanding LLMs to building production AI systems — step by step, project by project.
+> A hands-on curriculum for engineers who want to move from understanding LLMs to building AI systems — step by step, project by project.
 
 <table>
   <thead>
@@ -116,7 +132,7 @@ Open to AI/ML roles, consulting, and research work.
     <tr>
       <td align="center"><b>102</b></td>
       <td><a href="https://github.com/AdilShamim8/Customer-Support-Chatbot-102"><b>Customer Support Chatbot</b></a></td>
-      <td>A production-ready support bot with memory and context</td>
+      <td>A support chatbot implementation with memory and context</td>
       <td><code>RAG</code> <code>Memory</code> <code>Conversation Design</code></td>
     </tr>
     <tr>
@@ -141,6 +157,8 @@ Open to AI/ML roles, consulting, and research work.
 </table>
 
 > Each project builds on the last. Start at 101. Ship something real at every step.
+
+</details>
 
 ---
 
